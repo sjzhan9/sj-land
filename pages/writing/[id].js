@@ -30,6 +30,11 @@ export default function Post({ postData }) {
       </Head>
       <main className={util.page} id="aboutPage">
         <div className={util.pageColumn}>
+          <nav aria-label="Post navigation" style={{ marginBottom: "1.5rem" }}>
+            <Link href="/writing" className={`${util.description} ${util.normalLink}`}>
+              ← Writing
+            </Link>
+          </nav>
           <h1 className={util.header}>{postData.title}</h1>
           <div className={util.inset}>
             <p className={util.description}>{postData.date}</p>
